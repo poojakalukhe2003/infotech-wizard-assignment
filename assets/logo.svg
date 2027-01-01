@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="45.709" height="49.999" viewBox="0 0 45.709 49.999" fill="none">
+<defs><linearGradient id="grad_1" x1="3.933" y1="-12.534" x2="3.465" y2="12.365" gradientUnits="userSpaceOnUse"><stop offset="0.0000" stop-color="#2945a8" stop-opacity="1.0000"/><stop offset="0.1945" stop-color="#25409b" stop-opacity="1.0000"/><stop offset="0.5538" stop-color="#1b3179" stop-opacity="1.0000"/><stop offset="0.9534" stop-color="#0d1e4c" stop-opacity="1.0000"/></linearGradient><linearGradient id="grad_2" x1="7.183" y1="7.890" x2="2.203" y2="26.329" gradientUnits="userSpaceOnUse"><stop offset="0.0000" stop-color="#2945a8" stop-opacity="1.0000"/><stop offset="0.1945" stop-color="#25409b" stop-opacity="1.0000"/><stop offset="0.5538" stop-color="#1b3179" stop-opacity="1.0000"/><stop offset="0.9534" stop-color="#0d1e4c" stop-opacity="1.0000"/></linearGradient><linearGradient id="grad_3" x1="2.891" y1="-9.607" x2="4.727" y2="33.551" gradientUnits="userSpaceOnUse"><stop offset="0.0000" stop-color="#2945a8" stop-opacity="1.0000"/><stop offset="0.1945" stop-color="#25409b" stop-opacity="1.0000"/><stop offset="0.5538" stop-color="#1b3179" stop-opacity="1.0000"/><stop offset="0.9534" stop-color="#0d1e4c" stop-opacity="1.0000"/></linearGradient><linearGradient id="grad_4" x1="1.534" y1="-6.233" x2="3.659" y2="43.688" gradientUnits="userSpaceOnUse"><stop offset="0.0000" stop-color="#2945a8" stop-opacity="1.0000"/><stop offset="0.1945" stop-color="#25409b" stop-opacity="1.0000"/><stop offset="0.5538" stop-color="#1b3179" stop-opacity="1.0000"/><stop offset="0.9534" stop-color="#0d1e4c" stop-opacity="1.0000"/></linearGradient><linearGradient id="grad_5" x1="1.789" y1="-14.784" x2="3.736" y2="30.956" gradientUnits="userSpaceOnUse"><stop offset="0.0000" stop-color="#2945a8" stop-opacity="1.0000"/><stop offset="0.1945" stop-color="#25409b" stop-opacity="1.0000"/><stop offset="0.5538" stop-color="#1b3179" stop-opacity="1.0000"/><stop offset="0.9534" stop-color="#0d1e4c" stop-opacity="1.0000"/></linearGradient></defs>
+<g transform="matrix(1.000000 0.000000 0.000000 1.000000 0.000 -0.000)">
+<g transform="matrix(1.000000 0.000000 0.000000 1.000000 28.495 30.766)">
+<path d="M4.388 7.629 L7.251 5.223 L2.864 0.000 L0.000 2.406 L4.388 7.629 Z" fill="url(#grad_1)" fill-rule="nonzero"/>
+</g>
+<g transform="matrix(1.000000 0.000000 0.000000 1.000000 31.379 34.346)">
+<path d="M13.153 14.879 C14.590 13.671 14.732 11.509 13.464 10.124 L3.712 0.000 L0.000 3.118 L8.415 14.366 C9.560 15.854 11.715 16.087 13.153 14.879 Z" fill="url(#grad_2)" fill-rule="nonzero"/>
+</g>
+<path d="M38.210 21.996 C37.553 26.493 35.313 30.775 31.567 33.921 C23.456 40.734 11.315 39.678 4.502 31.568 C1.202 27.639 -0.371 22.660 0.074 17.548 C0.519 12.427 2.927 7.803 6.855 4.503 C10.784 1.202 15.763 -0.371 20.875 0.074 C25.987 0.519 30.620 2.927 33.920 6.856 C37.587 11.221 38.975 16.754 38.210 21.996 Z M4.125 16.990 C4.082 17.287 4.047 17.588 4.020 17.891 C3.668 21.949 4.916 25.901 7.536 29.020 C10.156 32.139 13.833 34.051 17.891 34.403 C21.948 34.756 25.901 33.508 29.020 30.888 C35.457 25.480 36.294 15.842 30.887 9.404 C28.268 6.286 24.590 4.373 20.532 4.020 C16.474 3.668 12.522 4.916 9.404 7.536 C6.517 9.961 4.665 13.291 4.125 16.990 Z" fill="#4356d6" fill-rule="nonzero"/>
+</g>
+<g transform="matrix(1.000000 0.000000 0.000000 1.000000 5.598 8.679)">
+<g transform="matrix(1.000000 0.000000 0.000000 1.000000 5.912 8.355)">
+<path d="M0.000 0.000 L0.000 13.839 C1.916 14.965 4.142 15.657 6.515 15.835 C6.740 15.852 6.964 15.864 7.188 15.871 L7.188 0.000 L0.000 0.000 Z" fill="url(#grad_3)" fill-rule="nonzero"/>
+</g>
+<g transform="matrix(1.000000 0.000000 0.000000 1.000000 14.304 3.523)">
+<path d="M0.000 0.000 L0.000 20.697 C2.585 20.589 5.061 19.855 7.188 18.562 L7.188 0.000 L0.000 0.000 Z" fill="#4356d6" fill-rule="nonzero"/>
+</g>
+<g transform="matrix(1.000000 0.000000 0.000000 1.000000 22.382 -0.000)">
+<path d="M0.047 21.026 C5.833 16.165 6.585 7.504 1.726 1.718 C1.197 1.088 0.618 0.516 0.000 0.000 L0.000 21.063 C0.016 21.051 0.032 21.039 0.047 21.026 Z" fill="url(#grad_4)" fill-rule="nonzero"/>
+</g>
+<g transform="matrix(1.000000 0.000000 0.000000 1.000000 0.000 12.095)">
+<path d="M0.000 0.000 C0.299 2.653 1.364 5.161 3.121 7.252 C3.647 7.878 4.223 8.447 4.837 8.961 L4.837 0.000 L0.000 0.000 Z" fill="url(#grad_5)" fill-rule="nonzero"/>
+</g>
+</g>
+</svg>

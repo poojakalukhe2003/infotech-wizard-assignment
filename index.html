@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simplifying Compliance for Research Analysts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Figtree:wght@500&family=Inter:wght@600&family=Roboto:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- Site Header -->
+    <header class="site-header" id="top">
+      <div class="header-inner">
+        <a href="#top" class="brand-logo" aria-label="Logo Home">
+          <img src="./assets/logo.svg" alt="" class="brand-logo__icon" />
+          <span class="brand-logo__text">Logo</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary Navigation">
+          <a href="#top" class="nav-link is-active">Home</a>
+          <a href="#about" class="nav-link">About us</a>
+          <a href="#services" class="nav-link">Our Services</a>
+          <a href="#pricing" class="nav-link">Pricing</a>
+          <a href="#faq" class="nav-link">FAQ</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-primary btn-contact">
+            <svg class="btn-icon" width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+              <g transform="translate(2 3)">
+                <path
+                  d="M14.494 13.694 L14.988 13.203 L13.841 12.050 L13.349 12.541 L14.494 13.694 Z M16.645 12.997 L18.715 14.123 L19.489 12.695 L17.420 11.571 L16.645 12.997 Z M19.112 16.359 L17.574 17.890 L18.719 19.041 L20.257 17.512 L19.112 16.359 Z M16.636 18.381 C15.065 18.529 11.003 18.398 6.602 14.023 L5.456 15.175 C10.257 19.949 14.828 20.183 16.788 20.000 L16.636 18.381 Z M6.602 14.023 C2.408 9.852 1.713 6.346 1.626 4.824 L0.003 4.916 C0.112 6.831 0.973 10.718 5.456 15.175 L6.602 14.023 Z M8.092 7.328 L8.403 7.018 L7.259 5.867 L6.948 6.176 L8.092 7.328 Z M8.650 3.080 L7.285 1.256 L5.983 2.231 L7.348 4.054 L8.650 3.080 Z M2.690 0.859 L0.989 2.549 L2.135 3.701 L3.835 2.011 L2.690 0.859 Z M7.520 6.752 C6.945 6.176 6.945 6.176 6.945 6.178 L6.943 6.178 L6.940 6.182 C6.889 6.234 6.842 6.291 6.802 6.352 C6.744 6.439 6.680 6.553 6.626 6.697 C6.494 7.069 6.461 7.468 6.531 7.857 C6.676 8.794 7.321 10.032 8.975 11.677 L10.121 10.524 C8.573 8.986 8.204 8.050 8.136 7.608 C8.104 7.398 8.137 7.294 8.147 7.270 C8.153 7.255 8.153 7.253 8.147 7.263 C8.137 7.278 8.126 7.292 8.114 7.305 L8.104 7.316 L8.093 7.326 L7.520 6.752 Z M8.975 11.677 C10.629 13.321 11.874 13.963 12.812 14.106 C13.292 14.179 13.678 14.121 13.972 14.011 C14.136 13.951 14.290 13.865 14.427 13.756 L14.481 13.707 L14.489 13.700 L14.492 13.697 L14.493 13.695 C14.493 13.695 14.494 13.694 13.921 13.118 C13.347 12.541 13.350 12.540 13.350 12.540 L13.352 12.538 L13.354 12.536 L13.361 12.530 L13.372 12.520 L13.413 12.487 C13.423 12.481 13.421 12.481 13.405 12.489 C13.378 12.499 13.272 12.533 13.059 12.500 C12.610 12.431 11.668 12.062 10.121 10.524 L8.975 11.677 Z M7.285 1.255 C6.180 -0.218 4.009 -0.452 2.690 0.859 L3.835 2.011 C4.412 1.438 5.434 1.498 5.983 2.231 L7.285 1.255 Z M1.627 4.825 C1.606 4.450 1.778 4.058 2.135 3.702 L0.988 2.550 C0.406 3.128 -0.052 3.947 0.003 4.916 L1.627 4.825 Z M17.574 17.890 C17.277 18.186 16.957 18.353 16.637 18.383 L16.788 20.000 C17.584 19.925 18.235 19.524 18.720 19.042 L17.574 17.890 Z M8.403 7.018 C9.470 5.958 9.549 4.282 8.651 3.082 L7.350 4.055 C7.786 4.639 7.721 5.405 7.257 5.868 L8.403 7.018 Z M18.716 14.124 C19.601 14.605 19.739 15.738 19.113 16.360 L20.260 17.512 C21.711 16.067 21.264 13.659 19.490 12.696 L18.716 14.124 Z M14.988 13.204 C15.404 12.790 16.074 12.689 16.646 12.998 L17.421 11.572 C16.247 10.932 14.791 11.109 13.842 12.052 L14.988 13.204 Z"
+                  fill="currentColor"
+                />
+              </g>
+            </svg>
+            <span>Contact us</span>
+          </a>
+
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggleBtn"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+          >
+            <img src="./assets/menu-icon.svg" alt="" class="menu-toggle__icon" />
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Slide-out Navigation Drawer (Tablet & Mobile) -->
+    <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true">
+      <aside
+        class="mobile-drawer"
+        id="mobileDrawer"
+        aria-label="Mobile Navigation"
+        role="dialog"
+        aria-modal="true"
+      >
+        <div class="mobile-drawer__header">
+          <a href="#top" class="brand-logo brand-logo--compact" aria-label="Logo Home">
+            <img src="./assets/logo.svg" alt="" class="brand-logo__icon" />
+            <span class="brand-logo__text">Logo</span>
+          </a>
+          <button
+            type="button"
+            class="drawer-close"
+            id="drawerCloseBtn"
+            aria-label="Close navigation menu"
+          >
+            <img src="./assets/close-icon.svg" alt="" />
+          </button>
+        </div>
+
+        <div class="mobile-drawer__body">
+          <nav class="mobile-nav" aria-label="Mobile Primary Navigation">
+            <a href="#top" class="mobile-nav__item is-active">
+              <img src="./assets/nav-home.svg" alt="" class="mobile-nav__icon" />
+              <span>Home</span>
+            </a>
+            <a href="#about" class="mobile-nav__item">
+              <img src="./assets/nav-about.svg" alt="" class="mobile-nav__icon" />
+              <span>About Us</span>
+            </a>
+            <a href="#services" class="mobile-nav__item">
+              <img src="./assets/icons/responsible.png" alt="" class="mobile-nav__icon" />
+              <span>Our Services</span>
+            </a>
+            <a href="#pricing" class="mobile-nav__item">
+              <img src="./assets/icons/price-tag.png" alt="" class="mobile-nav__icon" />
+              <span>Pricing</span>
+            </a>
+            <a href="#faq" class="mobile-nav__item">
+              <img src="./assets/icons/help.png" alt="" class="mobile-nav__icon" />
+              <span>FAQ</span>
+            </a>
+            <a href="#contact" class="mobile-nav__item">
+              <img src="./assets/icons/notebook-of-contacts.png" alt="" class="mobile-nav__icon" />
+              <span>Contact</span>
+            </a>
+          </nav>
+
+          <a href="#contact" class="btn btn-primary mobile-drawer__cta">
+            <svg class="btn-icon" width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+              <g transform="translate(2 3)">
+                <path
+                  d="M14.494 13.694 L14.988 13.203 L13.841 12.050 L13.349 12.541 L14.494 13.694 Z M16.645 12.997 L18.715 14.123 L19.489 12.695 L17.420 11.571 L16.645 12.997 Z M19.112 16.359 L17.574 17.890 L18.719 19.041 L20.257 17.512 L19.112 16.359 Z M16.636 18.381 C15.065 18.529 11.003 18.398 6.602 14.023 L5.456 15.175 C10.257 19.949 14.828 20.183 16.788 20.000 L16.636 18.381 Z M6.602 14.023 C2.408 9.852 1.713 6.346 1.626 4.824 L0.003 4.916 C0.112 6.831 0.973 10.718 5.456 15.175 L6.602 14.023 Z M8.092 7.328 L8.403 7.018 L7.259 5.867 L6.948 6.176 L8.092 7.328 Z M8.650 3.080 L7.285 1.256 L5.983 2.231 L7.348 4.054 L8.650 3.080 Z M2.690 0.859 L0.989 2.549 L2.135 3.701 L3.835 2.011 L2.690 0.859 Z M7.520 6.752 C6.945 6.176 6.945 6.176 6.945 6.178 L6.943 6.178 L6.940 6.182 C6.889 6.234 6.842 6.291 6.802 6.352 C6.744 6.439 6.680 6.553 6.626 6.697 C6.494 7.069 6.461 7.468 6.531 7.857 C6.676 8.794 7.321 10.032 8.975 11.677 L10.121 10.524 C8.573 8.986 8.204 8.050 8.136 7.608 C8.104 7.398 8.137 7.294 8.147 7.270 C8.153 7.255 8.153 7.253 8.147 7.263 C8.137 7.278 8.126 7.292 8.114 7.305 L8.104 7.316 L8.093 7.326 L7.520 6.752 Z M8.975 11.677 C10.629 13.321 11.874 13.963 12.812 14.106 C13.292 14.179 13.678 14.121 13.972 14.011 C14.136 13.951 14.290 13.865 14.427 13.756 L14.481 13.707 L14.489 13.700 L14.492 13.697 L14.493 13.695 C14.493 13.695 14.494 13.694 13.921 13.118 C13.347 12.541 13.350 12.540 13.350 12.540 L13.352 12.538 L13.354 12.536 L13.361 12.530 L13.372 12.520 L13.413 12.487 C13.423 12.481 13.421 12.481 13.405 12.489 C13.378 12.499 13.272 12.533 13.059 12.500 C12.610 12.431 11.668 12.062 10.121 10.524 L8.975 11.677 Z M7.285 1.255 C6.180 -0.218 4.009 -0.452 2.690 0.859 L3.835 2.011 C4.412 1.438 5.434 1.498 5.983 2.231 L7.285 1.255 Z M1.627 4.825 C1.606 4.450 1.778 4.058 2.135 3.702 L0.988 2.550 C0.406 3.128 -0.052 3.947 0.003 4.916 L1.627 4.825 Z M17.574 17.890 C17.277 18.186 16.957 18.353 16.637 18.383 L16.788 20.000 C17.584 19.925 18.235 19.524 18.720 19.042 L17.574 17.890 Z M8.403 7.018 C9.470 5.958 9.549 4.282 8.651 3.082 L7.350 4.055 C7.786 4.639 7.721 5.405 7.257 5.868 L8.403 7.018 Z M18.716 14.124 C19.601 14.605 19.739 15.738 19.113 16.360 L20.260 17.512 C21.711 16.067 21.264 13.659 19.490 12.696 L18.716 14.124 Z M14.988 13.204 C15.404 12.790 16.074 12.689 16.646 12.998 L17.421 11.572 C16.247 10.932 14.791 11.109 13.842 12.052 L14.988 13.204 Z"
+                  fill="currentColor"
+                />
+              </g>
+            </svg>
+            <span>Contact Us</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero-section" id="about">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="hero-container">
+          <div class="hero-content">
+            <h1 class="hero-title">
+              Simplifying
+              <span class="highlight-compliance">
+                Compliance
+                <img
+                  src="./assets/compliance-underline.svg"
+                  alt=""
+                  class="compliance-underline"
+                  aria-hidden="true"
+                />
+              </span>
+              for Research Analysts
+            </h1>
+
+            <p class="hero-subtitle">
+              Stay focused on your insights—we’ll handle the compliance. Our expert solutions
+              ensure your research practices meet every regulatory requirement with confidence and
+              ease
+            </p>
+
+            <ul class="hero-checklist">
+              <li class="checklist-item">
+                <span class="checklist-badge" aria-hidden="true">
+                  <img src="./assets/check-icon.svg" alt="" />
+                </span>
+                <span>End-to-end compliance support</span>
+              </li>
+              <li class="checklist-item">
+                <span class="checklist-badge" aria-hidden="true">
+                  <img src="./assets/check-icon.svg" alt="" />
+                </span>
+                <span>Regulatory filings made simple</span>
+              </li>
+              <li class="checklist-item">
+                <span class="checklist-badge" aria-hidden="true">
+                  <img src="./assets/check-icon.svg" alt="" />
+                </span>
+                <span>Tailored solutions for independent analysts &amp; firms</span>
+              </li>
+            </ul>
+
+            <div class="hero-actions">
+              <a href="#services" class="btn btn-primary btn-hero">Get Started</a>
+              <a href="#contact" class="btn btn-outline btn-hero">Book a Consultation</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <img
+              src="./assets/chevrons.svg"
+              alt=""
+              class="hero-chevrons"
+              aria-hidden="true"
+            />
+            <img
+              src="./assets/hero-illustration.svg"
+              alt="Research analyst working with compliance dashboard"
+              class="hero-illustration"
+            />
+
+            <div class="stat-badge stat-badge--rating">
+              <span class="stat-rating__score">4.8</span>
+              <div class="stat-rating__meta">
+                <div class="stat-rating__stars" aria-label="4.8 out of 5 stars">
+                  <img src="./assets/star-icon.svg" alt="" />
+                  <img src="./assets/star-icon.svg" alt="" />
+                  <img src="./assets/star-icon.svg" alt="" />
+                  <img src="./assets/star-icon.svg" alt="" />
+                  <img src="./assets/star-icon.svg" alt="" />
+                </div>
+                <span class="stat-rating__label">Clients Rating</span>
+              </div>
+            </div>
+
+            <div class="stat-badge stat-badge--trusted">
+              <img
+                src="./assets/icons/briefcase.png"
+                alt=""
+                class="stat-trusted__icon"
+                aria-hidden="true"
+              />
+              <div class="stat-trusted__meta">
+                <span class="stat-trusted__caption">Trusted by</span>
+                <span class="stat-trusted__count">250+</span>
+                <span class="stat-trusted__caption">Professionals</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Why Compliance Matters -->
+      <section class="why-section" id="services">
+        <div class="why-container">
+          <div class="why-header">
+            <h2 class="why-title">
+              Why <span class="text-primary">Compliance Matters</span> for Research Analysts
+            </h2>
+            <p class="why-description">
+              In today’s regulatory environment, even a small oversight can lead to penalties,
+              reputational risks, and loss of client trust. We help Research Analysts and firms
+              navigate complex compliance requirements so they can focus on delivering high-quality
+              research without worry.
+            </p>
+          </div>
+
+          <div class="why-body">
+            <div class="why-visual">
+              <img
+                src="./assets/decorative-swirl.svg"
+                alt=""
+                class="why-swirl"
+                aria-hidden="true"
+              />
+              <img
+                src="./assets/why-illustration.svg"
+                alt="Compliance analytics and risk assessment illustration"
+                class="why-illustration"
+              />
+            </div>
+
+            <img
+              src="./assets/chevrons.svg"
+              alt=""
+              class="why-chevrons"
+              aria-hidden="true"
+            />
+
+            <div class="why-cards">
+              <article class="feature-card">
+                <img
+                  src="./assets/icons/search.png"
+                  alt=""
+                  class="feature-card__icon"
+                  aria-hidden="true"
+                />
+                <div class="feature-card__content">
+                  <h3 class="feature-card__title">Regulatory Clarity</h3>
+                  <p class="feature-card__text">
+                    We decode complex compliance rules into simple, actionable steps.
+                  </p>
+                </div>
+              </article>
+
+              <article class="feature-card">
+                <img
+                  src="./assets/icons/clarity.png"
+                  alt=""
+                  class="feature-card__icon"
+                  aria-hidden="true"
+                />
+                <div class="feature-card__content">
+                  <h3 class="feature-card__title">Hassle-Free Filings Clarity</h3>
+                  <p class="feature-card__text">
+                    From registration to ongoing reporting—we manage it end-to-end.
+                  </p>
+                </div>
+              </article>
+
+              <article class="feature-card">
+                <img
+                  src="./assets/icons/risk.png"
+                  alt=""
+                  class="feature-card__icon"
+                  aria-hidden="true"
+                />
+                <div class="feature-card__content">
+                  <h3 class="feature-card__title">Risk Protection</h3>
+                  <p class="feature-card__text">
+                    Stay ahead of audits, inspections, and compliance gaps with
+                    proactive&nbsp;support.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
